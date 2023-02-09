@@ -33,7 +33,9 @@
 ### Player
 | Responsibilities | Collaborators |
 | --- | --- |
-| Takes photos such that code is scannable and geolocation is saved | ScannableCode, Map, Photo |
+| Takes photos such that code is scannable and geolocation is saved | ScannableCode |
+| | Map |
+| | Photo |
 
 
 # Map
