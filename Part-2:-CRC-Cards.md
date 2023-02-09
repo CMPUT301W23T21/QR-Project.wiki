@@ -4,29 +4,39 @@
 | --- | --- |
 | text | text |
 
-# ScannableCode
+# Code
 ### ScannableCode
 | Responsibilities | Collaborators |
 | --- | --- |
-| Contains data in the right format | Photo |
-| Calculates score based on the scoring system | Scanner |
+| Contains raw data | Photo |
+| | CodeScanner |
+
+### HashedCode
+| Responsibilities | Collaborators |
+| --- | --- |
+| Contains hashed data from scannable code | CodeScanner |
+| Calculates score based on the given system | |
+
+### CodeScanner
+| Responsibilities | Collaborators |
+| --- | --- |
+| Retrieves ScannableCode from Photos | Photo |
+| | ScannableCode |
+
+### CodeConverter
+| Responsibilities | Collaborators |
+| --- | --- |
+| Converts ScannableCode to HashedCode | ScannableCode |
+| | HashedCode |
 
 # Photo
 ### Photo
 | Responsibilities | Collaborators |
 | --- | --- |
-| Contains a scannable code | Player |
-| Contains geolocation of the scannable code | Scanner |
+| Contains scannable code | Player |
+| Contains geolocation of the scannable code | CodeScanner |
 | | ScannableCode |
 | | Map |
-
-
-# Scanner
-### Scanner
-| Responsibilities | Collaborators |
-| --- | --- |
-| Retrieves a scannable code from a photo | ScannableCode |
-| | Photo |
 
 
 # Player
