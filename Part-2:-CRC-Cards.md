@@ -14,7 +14,7 @@
 ### HashedCode
 | Responsibilities | Collaborators |
 | --- | --- |
-| Contains hashed data from scannable code | CodeScanner |
+| Contains hashed data from scannable code | CodeConverter |
 | Calculates score based on the given system | |
 
 ### CodeScanner
@@ -43,9 +43,13 @@
 ### Player
 | Responsibilities | Collaborators |
 | --- | --- |
-| Takes photos such that code is scannable and geolocation is saved | ScannableCode |
+| Takes photos such that code is scannable and geolocation is saved ## | ScannableCode |
 | | Map |
 | | Photo |
+### PlayerDB
+| Responsibilities | Collaborators |
+| --- | --- |
+| Store Player's information | --- |
 
 
 # Map
