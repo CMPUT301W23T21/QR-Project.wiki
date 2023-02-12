@@ -10,10 +10,10 @@
 ## RECORD:
 | ID               | Risk Level        | Story Point        | User Story    |
 |------------------|-------------------|--------------------|---------------|
-| Abdullah Khadeli | akhadeli          | akhadeli           |    [ ]        |
-| Aksshat Khanna   | aksshatkhanna25   | aksshat            |    [x]        |
-| Justin Robertson | JustinRob1        | jtrober1           |    [x]        |
-| Khoi Le          | khoile99999       | phuocngu           |    [x]        |
-| Luke Wismer      | lukewismer        | lwismer            |    [x]        |
-| Paul Startsev    | PashokKalashnikov | pstartse           |    [x]        |
+| Abdullah Khadeli | akhadeli          | akhadeli           |    ✅         |
+| Aksshat Khanna   | aksshatkhanna25   | aksshat            |    ✅         |
+| Justin Robertson | JustinRob1        | jtrober1           |    ✅         |
+| Khoi Le          | khoile99999       | phuocngu           |    ✅         |
+| Luke Wismer      | lukewismer        | lwismer            |    ✅         |
+| Paul Startsev    | PashokKalashnikov | pstartse           |    ✅         |
 
