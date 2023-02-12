@@ -1,4 +1,4 @@
-# Members attending:
+# Members Attendance:
 
 - [ ] Luke (excused)
 - [x] Justin
@@ -7,7 +7,7 @@
 - [x] Abdullah
 - [x] Khoi
 
-# Planned work:
+# Planned Work:
 - All members follow along the project and support each other! The work was divided equally to group members.
      - Product Backlog: Khoi and Justin:
      - User Interface Mockups and Storyboard Sequences: Luke and Abdullah
