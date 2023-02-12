@@ -4,7 +4,7 @@
 - Each issue specifies acceptance criteria that must be met before closing the issue.
 - Each issue specifies unknowns that should be determined before starting work on the issue.
 - Story points are allocated using fibonacci values (1, 2, 3, 5, 8, 13).
-- Risk is assigned using values Low, Medium and High.
+- Risk is assigned using values Low, Medium, and High.
 - The assignment of risk and story points was done via consensus.
 
 ## RECORD:
