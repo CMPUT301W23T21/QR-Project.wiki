@@ -8,6 +8,7 @@
 - Each user story is assigned a risk level of low, medium or high indicating the relative uncertainty of the successful completion of the user story.
 - The user stories risk level and story points are not final and are subject to change.
 
+## Record:
 | User Story Code | User Story Description | Risk Level | Story Points |
 |-----------------------|--------------------------------|-------------------|--------------------|
 | [US 01.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/2) | As a player, I want to add new QR codes to my account. | Medium | 5 | 
@@ -34,13 +35,4 @@
 | [US 08.02.01](https://github.com/CMPUT301W23T21/QR-Project/issues/23) | As a player, I want to be able to decline recording geolocation for privacy reasons. | High | 8 |
 | [US 09.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/24) | As an owner, I don’t want to store big images online. | Medium | 8 |
 
-## Record:
-| ID               | Risk Level        | Story Label        | User Stories  |
-|------------------|-------------------|--------------------|---------------|
-| Abdullah Khadeli | akhadeli          | akhadeli           |    ✅         |
-| Aksshat Khanna   | aksshatkhanna25   | aksshat            |    ✅         |
-| Justin Robertson | JustinRob1        | jtrober1           |    ✅         |
-| Khoi Le          | khoile99999       | phuocngu           |    ✅         |
-| Luke Wismer      | lukewismer        | lwismer            |    ✅         |
-| Paul Startsev    | PashokKalashnikov | pstartse           |    ✅         |
 
