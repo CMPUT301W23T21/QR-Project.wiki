@@ -1,6 +1,6 @@
 # Members attending:
 
-- [ ] Luke (dodgeball game)
+- [ ] Luke (excused)
 - [x] Justin
 - [x] Paul
 - [x] Aksshat
