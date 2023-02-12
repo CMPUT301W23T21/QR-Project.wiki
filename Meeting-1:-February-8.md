@@ -9,9 +9,9 @@
 
 # Planned work:
 - All members follow along the project and support each other! The work was divided equally to group members.
-     - Khoi and Justin: Product Backlog
-     - Luke and Abdullah: User Interface Mockups and Storyboard Sequences
-     - Paul and Aksshat: CRC Cards
+     - Product Backlog: Khoi and Justin:
+     - User Interface Mockups and Storyboard Sequences: Luke and Abdullah
+     - CRC Cards: Paul and Aksshat: 
 
 
 # Links:
