@@ -10,7 +10,7 @@
 
 ## Record:
 | User Story Code | User Story Description | Risk Level | Story Points |
-|-----------------------|--------------------------------|-------------------|--------------------|
+|----------------------------|--------------------------------|-------------------|--------------------|
 | [US 01.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/2) | As a player, I want to add new QR codes to my account. | Medium | 5 | 
 |[US 01.02.01](https://github.com/CMPUT301W23T21/QR-Project/issues/4) | As a player, I want to see what QR codes I have added to my account. | Low | 3 | 
 | [US 01.03.01](https://github.com/CMPUT301W23T21/QR-Project/issues/5) | As a player, I want to remove QR codes from my account. | Medium | 5 | 
