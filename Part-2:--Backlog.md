@@ -1,4 +1,4 @@
-# Part 2: Backlog of the Project:
+# Backlog of the Project:
 - We have summarised the issues in the backlog below.
 - The entire team created the issues in group sessions, dividing the work equally.
 - Each issue specifies acceptance criteria that must be met before closing the issue.
