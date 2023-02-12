@@ -14,6 +14,9 @@
 |[US 01.02.01](https://github.com/orgs/CMPUT301W23T21/projects/2?pane=issue&itemId=20257401) | As a player, I want to see what QR codes I have added to my account. | Low | 3 | 
 | [US 01.03.01](https://github.com/orgs/CMPUT301W23T21/projects/2?pane=issue&itemId=20257409) | As a player, I want to remove QR codes from my account. | Medium | 5 | 
 | [US 01.04.01](https://github.com/orgs/CMPUT301W23T21/projects/2?pane=issue&itemId=20257414) | As a player, I want to see my highest and lowest scoring QR codes. | Low | 5 |
+| [US 01.05.01](https://github.com/orgs/CMPUT301W23T21/projects/2?pane=issue&itemId=20257423) | As a player, I want to see the sum of scores of QR codes that I have scanned. | Low | 2 |
+| [US 01.06.01](https://github.com/orgs/CMPUT301W23T21/projects/2?pane=issue&itemId=20257428) | As a player, I want to see the total number of QR codes that I have scanned. | Low | 2 |
+| [US 01.07.01](https://github.com/orgs/CMPUT301W23T21/projects/2?pane=issue&itemId=20257441) | As a player, I want to see other player’s profiles. | Medium | 8 |
  
 
 ## Record:
