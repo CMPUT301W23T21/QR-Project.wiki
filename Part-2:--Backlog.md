@@ -9,7 +9,7 @@
 - The user stories risk level and story points are not final and are subject to change.
 
 | User Story Code | User Story Description | Risk Level | Story Points |
-|-----------------|------------------------|------------|--------------|
+|-----------------------|--------------------------------|-------------------|--------------------|
 | [US 01.01.01](https://github.com/orgs/CMPUT301W23T21/projects/2?pane=issue&itemId=20257246) | As a player, I want to add new QR codes to my account. | As a player, I want to add new QR codes to my account. | Medium | 5 | 
 |[US 01.02.01](https://github.com/orgs/CMPUT301W23T21/projects/2?pane=issue&itemId=20257401) | As a player, I want to see what QR codes I have added to my account. | Low | 3 | 
 | [US 01.03.01](https://github.com/orgs/CMPUT301W23T21/projects/2?pane=issue&itemId=20257409) | As a player, I want to remove QR codes from my account. | Medium | 5 | 
