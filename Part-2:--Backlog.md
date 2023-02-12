@@ -8,7 +8,7 @@
 - Each user story is assigned a risk level of low, medium or high indicating the relative uncertainty of the successful completion of the user story.
 - The user stories risk level and story points are not final and are subject to change.
 
-## Record:
+# Record:
 | User Story Code | User Story Description | Risk Level | Story Points |
 |----------------------------|--------------------------------|-------------------|--------------------|
 | [US 01.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/2) | As a player, I want to add new QR codes to my account. | Medium | 5 | 
