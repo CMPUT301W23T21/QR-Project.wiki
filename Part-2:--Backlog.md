@@ -31,7 +31,7 @@
 | [US 06.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/19) | As a player, I want to see a map of geo-locations of nearby QR codes. | High | 13 |
 | [US 07.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/20) | As a player, I want to see game-wide high scores of all players. | Medium | 5 |
 | [US 07.02.01](https://github.com/CMPUT301W23T21/QR-Project/issues/21) | As a player, I want an estimate of my ranking for the highest scoring unique QR code. | Medium | 5 |
-| [US 08.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/22) | As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport. | Medium | 5 |
+| [US 08.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/22) | As a player, I don’t want the actual code recorded. (E.g., so I can scan and score my vaccine passport). | Medium | 5 |
 | [US 08.02.01](https://github.com/CMPUT301W23T21/QR-Project/issues/23) | As a player, I want to be able to decline recording geolocation for privacy reasons. | High | 8 |
 | [US 09.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/24) | As an owner, I don’t want to store big images online. | Medium | 8 |
 
