@@ -8,8 +8,8 @@
 - The assignment of risk and story points was done via consensus.
 
 ## RECORD:
-| Student Name     | GitHub ID         | CCID               |
-|------------------|-------------------|--------------------|
+| ID               | Risk Level        | Story Point        | User Story
+|------------------|-------------------|--------------------|----------------
 | Abdullah Khadeli | akhadeli          | akhadeli           | 
 | Aksshat Khanna   | aksshatkhanna25   | aksshat            | 
 | Justin Robertson | JustinRob1        | jtrober1           |
