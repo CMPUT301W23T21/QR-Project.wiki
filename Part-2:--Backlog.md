@@ -8,7 +8,7 @@
 - The assignment of risk and story points was done via consensus.
 
 ## RECORD:
-| ID               | Risk Level        | Story Point        | User Story    |
+| ID               | Risk Level        | Story Label        | User Stories  |
 |------------------|-------------------|--------------------|---------------|
 | Abdullah Khadeli | akhadeli          | akhadeli           |    ✅         |
 | Aksshat Khanna   | aksshatkhanna25   | aksshat            |    ✅         |
