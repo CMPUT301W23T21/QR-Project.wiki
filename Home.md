@@ -1,14 +1,14 @@
 # Welcome to the QR-Project Wiki!
 
 ## Team Members:
-| Student Name     | GitHub ID         |
-|------------------|-------------------|
-| Abdullah Khadeli | akhadeli          |
-| Aksshat Khanna   | aksshatkhanna25   |
-| Justin Robertson | JustinRob1        |
-| Khoi Le          | khoile99999       |
-| Luke Wismer      | lukewismer        |
-| Paul Startsev    | PashokKalashnikov |
+| Student Name     | GitHub ID         | CCID               |
+|------------------|-------------------|--------------------|
+| Abdullah Khadeli | akhadeli          | akhadeli           | 
+| Aksshat Khanna   | aksshatkhanna25   | aksshat            | 
+| Justin Robertson | JustinRob1        | jtrober1           |
+| Khoi Le          | khoile99999       | phuocngu           |
+| Luke Wismer      | lukewismer        | lwismer            |
+| Paul Startsev    | PashokKalashnikov | pstartse           |
 
 ## Meetings:
 * [Meeting 1](https://github.com/CMPUT301W23T21/QR-Project/wiki/Meeting-1:-February-8)
