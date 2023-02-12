@@ -8,6 +8,10 @@
 - [x] Khoi
 
 # Planned work:
+- Khoi and Justin: Product Backlog
+- Luke and Abdullah: User Interface Mockups and Storyboard Sequences
+- Paul and Aksshat: CRC Cards
+- All members follow along the project and support each other!
 
 # Links:
 Problem description: https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418
