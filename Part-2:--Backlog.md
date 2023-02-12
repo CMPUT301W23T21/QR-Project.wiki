@@ -10,7 +10,7 @@
 ## RECORD:
 | ID               | Risk Level        | Story Point        | User Story    |
 |------------------|-------------------|--------------------|---------------|
-| Abdullah Khadeli | akhadeli          | akhadeli           |    [x]        |
+| Abdullah Khadeli | akhadeli          | akhadeli           |    [ ]        |
 | Aksshat Khanna   | aksshatkhanna25   | aksshat            |    [x]        |
 | Justin Robertson | JustinRob1        | jtrober1           |    [x]        |
 | Khoi Le          | khoile99999       | phuocngu           |    [x]        |
