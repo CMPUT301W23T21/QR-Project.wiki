@@ -16,4 +16,5 @@
 ## Project Part 2:
 * [CRC Cards](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-2:-CRC-Cards)
 * [Product Backlog](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-2:--Backlog)
+* [Kanban Board](https://github.com/orgs/CMPUT301W23T21/projects/2)
 
