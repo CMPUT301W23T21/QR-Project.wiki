@@ -58,6 +58,13 @@
 | --- | --- |
 | Places all photos on the map using their geolocation | Photo | -->
 
+
+
+
+
+
+
+
 ### A high-level overview of the main classes and their responsibilities in the QR code hunting app using CRC cards.
 
 # QRCodeScanner
@@ -76,10 +83,21 @@
 |Store the hash of the scanned QR codes to avoid duplicates|Map|
 |Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score||
 
+# PlayersDB
+| Responsibilities | Collaborators |
+| --- | --- |
+|Adding player entities|PlayerAccount|
+|Performing actions: edit, delete player info etc|PlayerDBConnector|
+
+# PlayerDBConnector
+| Responsibilities | Collaborators |
+| --- | --- |
+|Connects to the Firebase Firestore database|PlayerDB|
+
 # ScoringSystem
 | Responsibilities | Collaborators |
 | --- | --- |
-|Score the QR codes based on certain properties like repeated nibbles or bytes (hex digits)|QRCodeScanner|
+|Score the QR codes based on certain properties like hex digits|QRCodeScanner|
 |Provide a score for each scanned QR code|PlayerAccount|
 |Store a record of the scores of all scanned QR codes||
 
