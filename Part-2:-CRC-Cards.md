@@ -11,6 +11,9 @@
 | Contains raw data | Photo |
 | | CodeScanner |
 
+### QRCode
+| Responsibilities | Collaborators |
+
 ### HashedCode
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -76,6 +79,18 @@
 |Record geolocation of the scanned code||
 |Add the score and the hash of the scanned code to the player's account||
 
+# QRCode
+| Responsibilities | Collaborators |
+| --- | --- |
+| Contains hashed data produced by the scanner | Scanner |
+| Stores the players who scanned it | Player |
+| Stores the photo with geolocation |  Photo |
+
+# Photo
+| Responsibilies | Collaborators |
+| --- | --- |
+| Stores geolocation of the QR Code internally | QRCode |
+| Shows the whereabouts of the QR Code | Scanner |
 
 # Player
 ### PlayerAccount
