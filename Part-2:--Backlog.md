@@ -8,11 +8,10 @@
 - Each user story is assigned a risk level of low, medium or high indicating the relative uncertainty of the successful completion of the user story.
 - The user stories risk level and story points are not final and are subject to change.
 
-# Record:
-| User Story Code | User Story Description | Risk Level | Story Points |
-|----------------------------|--------------------------------|-------------------|--------------------|
+| User Story Code | User Story Description | Risk Level | Story Points | Half-Way Checkpoint |
+|----------------------------|--------------------------------|-------------------|--------------------|--------------------|
 | [US 01.01.01](https://github.com/CMPUT301W23T21/QR-Project/issues/2) | As a player, I want to add new QR codes to my account. | Medium | 5 | 
-|[US 01.02.01](https://github.com/CMPUT301W23T21/QR-Project/issues/4) | As a player, I want to see what QR codes I have added to my account. | Low | 3 | 
+|[US 01.02.01](https://github.com/CMPUT301W23T21/QR-Project/issues/4) | As a player, I want to see what QR codes I have added to my account. | Low | 3 | X |
 | [US 01.03.01](https://github.com/CMPUT301W23T21/QR-Project/issues/5) | As a player, I want to remove QR codes from my account. | Medium | 5 | 
 | [US 01.04.01](https://github.com/CMPUT301W23T21/QR-Project/issues/6) | As a player, I want to see my highest and lowest scoring QR codes. | Low | 5 |
 | [US 01.05.01](https://github.com/CMPUT301W23T21/QR-Project/issues/7) | As a player, I want to see the sum of scores of QR codes that I have scanned. | Low | 2 |
