@@ -1,7 +1,8 @@
 # User Interface Mockup
 
-- Diagram the layout of our main user interface and major dialogs, with comments describing the important elements. 
-- Also, diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Within the diagrams, reference the relevant requirements.
+- User Interface Mockup was used creating Figma. Link to the file can be found [here](https://www.figma.com/file/9gTVKaeWbIoekHM4ro3gAD/Untitled?node-id=0%3A1&t=PWrhhQVEwpvc4zMd-1) 
+
+
 <img width="436" alt="Screen Shot 2023-02-13 at 1 29 39 PM" src="https://user-images.githubusercontent.com/63995854/218568195-5391a651-4d5d-4067-928e-dc83fe2703ab.png">
 <img width="404" alt="Screen Shot 2023-02-13 at 1 29 55 PM" src="https://user-images.githubusercontent.com/63995854/218568223-baed43da-4318-4897-a256-01d869b9c9a1.png">
 <img width="414" alt="Screen Shot 2023-02-13 at 1 30 01 PM" src="https://user-images.githubusercontent.com/63995854/218568302-f34afbad-b451-4cb0-b4b6-5bdc3aa1d3a5.png">
