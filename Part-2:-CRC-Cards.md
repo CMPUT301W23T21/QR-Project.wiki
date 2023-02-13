@@ -140,7 +140,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 |Show the location of the scanned QR codes on a map|PlayerAccount|
-|Show other players' activity, including their scanned QR codes and photos||
+|Show other players' activity, including their scanned QR codes and photos| Photo |
 |Allow players to search for QR codes in a certain region||
 
 
