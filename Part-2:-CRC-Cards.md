@@ -1,4 +1,4 @@
-# Template
+<!-- # Template
 ### Class 1
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -56,4 +56,39 @@
 ### Map
 | Responsibilities | Collaborators |
 | --- | --- |
-| Places all photos on the map using their geolocation | Photo |
+| Places all photos on the map using their geolocation | Photo | -->
+
+### A high-level overview of the main classes and their responsibilities in the QR code hunting app using CRC cards.
+
+# QRCodeScanner
+| Responsibilities | Collaborators |
+| --- | --- |
+|Scan and recognize QR codes and barcodes|Player Account|
+|Hash the scanned code and score it based on a scoring system|Scoring System|
+|Take photo of the scanned object|Map|
+|Record geolocation of the scanned code||
+|Add the score and the hash of the scanned code to the player's account||
+
+# PlayerAccount
+| Responsibilities | Collaborators |
+| --- | --- |
+|Store player's information, including the total score, scanned QR codes, and photos|QR Code Scanner|
+|Store the hash of the scanned QR codes to avoid duplicates|Map|
+|Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score||
+
+# ScoreCalculation
+| Responsibilities | Collaborators |
+| --- | --- |
+|Score the QR codes based on certain properties like repeated nibbles or bytes (hex digits)|R Code Scanner|
+|Provide a score for each scanned QR code|Player Account|
+|Store a record of the scores of all scanned QR codes||
+
+# Map
+| Responsibilities | Collaborators |
+| --- | --- |
+|Show the location of the scanned QR codes on a map|Player Account|
+|Show other players' activity, including their scanned QR codes and photos|QR Code Scanner|
+|Allow players to search for QR codes in a certain region||
+
+
+
