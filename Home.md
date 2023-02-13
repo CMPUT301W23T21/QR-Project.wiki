@@ -16,5 +16,7 @@
 ## Project Part 2:
 * [CRC Cards](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-2:-CRC-Cards)
 * [Product Backlog](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-2:--Backlog)
+* [User Interface Mockup](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-2:-User-Interface-Mockup)
+* [Storyboard Sequences](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-2:-Storyboard-Sequences)
 * [Kanban Board](https://github.com/orgs/CMPUT301W23T21/projects/2)
 
