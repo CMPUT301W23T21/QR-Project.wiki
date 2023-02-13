@@ -63,8 +63,8 @@
 # QRCodeScanner
 | Responsibilities | Collaborators |
 | --- | --- |
-|Scan and recognize QR codes and barcodes|Player Account|
-|Hash the scanned code and score it based on a scoring system|Scoring System|
+|Scan and recognize QR codes and barcodes|PlayerAccount|
+|Hash the scanned code and score it based on a scoring system|ScoringSystem|
 |Take photo of the scanned object|Map|
 |Record geolocation of the scanned code||
 |Add the score and the hash of the scanned code to the player's account||
@@ -72,22 +72,22 @@
 # PlayerAccount
 | Responsibilities | Collaborators |
 | --- | --- |
-|Store player's information, including the total score, scanned QR codes, and photos|QR Code Scanner|
+|Store player's information, including the total score, scanned QR codes, and photos|QRCodeScanner|
 |Store the hash of the scanned QR codes to avoid duplicates|Map|
 |Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score||
 
-# ScoreCalculation
+# ScoringSystem
 | Responsibilities | Collaborators |
 | --- | --- |
-|Score the QR codes based on certain properties like repeated nibbles or bytes (hex digits)|R Code Scanner|
-|Provide a score for each scanned QR code|Player Account|
+|Score the QR codes based on certain properties like repeated nibbles or bytes (hex digits)|QRCodeScanner|
+|Provide a score for each scanned QR code|PlayerAccount|
 |Store a record of the scores of all scanned QR codes||
 
 # Map
 | Responsibilities | Collaborators |
 | --- | --- |
-|Show the location of the scanned QR codes on a map|Player Account|
-|Show other players' activity, including their scanned QR codes and photos|QR Code Scanner|
+|Show the location of the scanned QR codes on a map|PlayerAccount|
+|Show other players' activity, including their scanned QR codes and photos|QRCodeScanner|
 |Allow players to search for QR codes in a certain region||
 
 
