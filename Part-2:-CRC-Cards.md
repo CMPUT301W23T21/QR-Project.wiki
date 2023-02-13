@@ -76,36 +76,56 @@
 |Record geolocation of the scanned code||
 |Add the score and the hash of the scanned code to the player's account||
 
-# PlayerAccount
+
+# Player
+### PlayerAccount
 | Responsibilities | Collaborators |
 | --- | --- |
 |Store player's information, including the total score, scanned QR codes, and photos|QRCodeScanner|
 |Store the hash of the scanned QR codes to avoid duplicates|Map|
 |Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score||
 
-# PlayersDB
+### PlayersDB
 | Responsibilities | Collaborators |
 | --- | --- |
-|Adding player entities|PlayerAccount|
+|Maintaining player entities|PlayerAccount|
 |Performing actions: edit, delete player info etc|PlayerDBConnector|
 
-# PlayerDBConnector
+### PlayerDBConnector
 | Responsibilities | Collaborators |
 | --- | --- |
 |Connects to the Firebase Firestore database|PlayerDB|
 
-# ScoringSystem
+
+
+# Scoring
+
+### ScoringSystem
 | Responsibilities | Collaborators |
 | --- | --- |
 |Score the QR codes based on certain properties like hex digits|QRCodeScanner|
 |Provide a score for each scanned QR code|PlayerAccount|
 |Store a record of the scores of all scanned QR codes||
 
-# Map
+### ScoreDB
+| Responsibilities | Collaborators |
+| --- | --- |
+|Maintains the score of a particular player in DB|ScoringSystem|
+||ScoreDBConnector|
+
+### ScoreDBConnector
+| Responsibilities | Collaborators |
+| --- | --- |
+|Connects to the Firebase Firestore database|ScoreDB|
+
+
+
+
+# Map 
 | Responsibilities | Collaborators |
 | --- | --- |
 |Show the location of the scanned QR codes on a map|PlayerAccount|
-|Show other players' activity, including their scanned QR codes and photos|QRCodeScanner|
+|Show other players' activity, including their scanned QR codes and photos||
 |Allow players to search for QR codes in a certain region||
 
 
