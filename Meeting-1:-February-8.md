@@ -8,7 +8,7 @@
 - [x] Khoi
 
 # Planned Work:
-- All members follow along the project and support each other! The work was divided equally to group members.
+- The work was divided equally to group members.
      - Product Backlog: Khoi and Justin:
      - User Interface Mockups and Storyboard Sequences: Luke and Abdullah
      - CRC Cards: Paul and Aksshat: 
