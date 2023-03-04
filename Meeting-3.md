@@ -8,7 +8,7 @@
 - [x] Khoi
 
 # Planned Work:
-The following user stories are to be completed by March 1st
+The following user stories are to be completed by March 8th
 
 Khoi, Justin, Paul:
 * US 01.01.01
