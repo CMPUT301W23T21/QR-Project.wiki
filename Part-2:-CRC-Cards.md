@@ -75,16 +75,23 @@
 | --- | --- |
 |Scan and recognize QR codes and barcodes|PlayerAccount|
 |Hash the scanned code and score it based on a scoring system|ScoringSystem|
-|Take photo of the scanned object|Map|
+|Take a photo of the scanned object|Map|
 |Record geolocation of the scanned code||
 |Add the score and the hash of the scanned code to the player's account||
 
 # QRCode
 | Responsibilities | Collaborators |
 | --- | --- |
-| Contains hashed data produced by the scanner | Scanner |
+| Contains a Hash object, photo with geolocation, and name of the QRCode | Scanner |
 | Stores the players who scanned it | Player |
 | Stores the photo with geolocation |  Photo |
+| | Hash |
+
+# Hash
+| Responsibilities | Collaborators |
+| --- | --- |
+| Contains hashed string | QRCode |
+| Calculates score from hashed string based on some rule| |
 
 # Photo
 | Responsibilies | Collaborators |
