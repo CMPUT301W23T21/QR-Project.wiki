@@ -22,3 +22,6 @@
 * [Storyboard Sequences](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-2:-Storyboard-Sequences)
 * [Kanban Board](https://github.com/orgs/CMPUT301W23T21/projects/2)
 
+## Project Part 3:
+
+
