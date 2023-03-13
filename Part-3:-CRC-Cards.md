@@ -57,11 +57,11 @@
 ### PlayerAccount
 | Responsibilities | Collaborators |
 | --- | --- |
-|Store player's information, including the total score, scanned QR codes, and photos locally|QRCodeScanner|
-||Map|
-| Adds new QRCodes to its collection |FireStore|
-| Deletes QRCodes from its collection |
-|Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score||
+| Store player's information, including the total score, scanned QR codes, and photos locally| QRCodeScanner |
+| Adds new QRCodes to its collection | Map |
+| Deletes QRCodes from its collection | FireStore |
+| Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score |
+|| |
 
 ### FireStore
 | Responsibilities | Collaborators |
