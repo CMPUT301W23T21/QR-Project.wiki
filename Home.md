@@ -24,5 +24,6 @@
 
 ## Project Part 3:
 * [CRC Cards](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-3:-CRC-Cards)
+* [UML](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-3:-UML)
 
 
