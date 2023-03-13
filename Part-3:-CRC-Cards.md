@@ -105,8 +105,8 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Contains a Hash object, photo with geolocation, and name of the QRCode | Hash |
-| Allows the player to scan the QR_Code | FireStore |
-| Stores the photo with geolocation | QRCodeActivity |
+| Creates a map of key values | FireStore |
+| | QRCodeActivity |
 | Gets photo of the QR_Code and geolocation| UserHomeActivity |
 | | LeaderboardAcitvity |
 
@@ -114,7 +114,8 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Contains hashed string | QRCode |
-| Calculates score from hashed string based on some rule| |
+| Calculates score from hashed string | |
+| Generates names from hashed string | |
 
 # Photo
 | Responsibilities | Collaborators |
@@ -126,10 +127,10 @@
 ### PlayerAccount
 | Responsibilities | Collaborators |
 | --- | --- |
-|Store player's information, including the total score, scanned QR codes, and photos|QRCodeScanner|
-|Player enters their personal information (username, email, phoneNumber)|Map|
-|Player can also remove the QR codes if they wish|FireStore|
-|Store the hash of the scanned QR codes to avoid duplicates|
+|Store player's information, including the total score, scanned QR codes, and photos locally|QRCodeScanner|
+||Map|
+| Adds new QRCodes to its collection |FireStore|
+| Deletes QRCodes from its collection |
 |Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score||
 
 ### FireStore
@@ -142,7 +143,7 @@
 |Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score|LeaderboardActivity|
 ||UserHomeActivity|
 ||UserProfileActivity|
-||Hash|
+|||
 
 
 # Map 
@@ -150,7 +151,7 @@
 | --- | --- |
 |Show the location of the scanned QR codes on a map|Player|
 |Show other players' activity, including their scanned QR codes and photos| QR_Code|
-|Allow players to search for QR codes in a certain region|Hash|
+|Allow players to search for QR codes in a certain region||
 
 
 
