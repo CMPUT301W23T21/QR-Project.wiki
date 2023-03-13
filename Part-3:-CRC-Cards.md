@@ -104,6 +104,8 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 |Store player's information, including the total score, scanned QR codes, and photos|QRCodeScanner|
+|Player enters their personal information (username, email, phoneNumber)|
+|Player can also remove the QR codes if they wish|
 |Store the hash of the scanned QR codes to avoid duplicates|Map|
 |Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score||
 
