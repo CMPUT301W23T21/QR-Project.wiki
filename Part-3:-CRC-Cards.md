@@ -73,11 +73,14 @@
 # QRCodeActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-|Scans and recognises QR codes and barcodes|PlayerAccount|
-|Hashes the scanned code and score it based on a scoring system|ScoringSystem|
+|Scans and recognises QR codes and barcodes|LandingPageActivity|
+|Hashes the scanned code and score it based on a scoring system|LeaderboardActivity|
 |Takes a photo of the scanned object|Map|
-|Records geolocation of the scanned code||
-|Adds the score and the hash of the scanned code to the player's account||
+|Records geolocation of the scanned code|UserHomeActivity|
+|Adds the score and the hash of the scanned code to the player's account|UserProfileActivity|
+||ScanActivity|
+||Player|
+||QR_Code|
 
 # QR_Code
 | Responsibilities | Collaborators |
