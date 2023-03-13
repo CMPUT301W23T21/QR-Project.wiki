@@ -11,7 +11,7 @@
 | Contains raw data | Photo |
 | | CodeScanner |
 
-### QRCode
+### QR-Code
 | Responsibilities | Collaborators |
 
 ### HashedCode
@@ -70,22 +70,23 @@
 
 ### A high-level overview of the main classes and their responsibilities in the QR code hunting app using CRC cards.
 
-# QRCodeScanner
+# QRCodeActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-|Scan and recognize QR codes and barcodes|PlayerAccount|
-|Hash the scanned code and score it based on a scoring system|ScoringSystem|
-|Take a photo of the scanned object|Map|
-|Record geolocation of the scanned code||
-|Add the score and the hash of the scanned code to the player's account||
+|Scans and recognises QR codes and barcodes|PlayerAccount|
+|Hashes the scanned code and score it based on a scoring system|ScoringSystem|
+|Takes a photo of the scanned object|Map|
+|Records geolocation of the scanned code||
+|Adds the score and the hash of the scanned code to the player's account||
 
-# QRCode
+# QR_Code
 | Responsibilities | Collaborators |
 | --- | --- |
-| Contains a Hash object, photo with geolocation, and name of the QRCode | Scanner |
-| Stores the players who scanned it | Player |
-| Stores the photo with geolocation |  Photo |
-| | Hash |
+| Contains a Hash object, photo with geolocation, and name of the QRCode | Hash |
+| Stores the players who scanned it | FireStore |
+| Stores the photo with geolocation | QRCodeActivity |
+| | UserHomeActivity |
+| | LeaderboardAcitvity |
 
 # Hash
 | Responsibilities | Collaborators |
