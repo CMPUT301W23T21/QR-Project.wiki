@@ -117,7 +117,7 @@
 | Calculates score from hashed string based on some rule| |
 
 # Photo
-| Responsibilies | Collaborators |
+| Responsibilities | Collaborators |
 | --- | --- |
 | Stores geolocation of the QR Code internally | QRCode |
 | Shows the whereabouts of the QR Code | Scanner |
@@ -143,24 +143,6 @@
 ||UserHomeActivity|
 ||UserProfileActivity|
 ||Hash|
-
-
-
-
-# Scoring
-
-### ScoringSystem
-| Responsibilities | Collaborators |
-| --- | --- |
-|Score the QR codes based on certain properties like hex digits|QRCodeScanner|
-|Provide a score for each scanned QR code|PlayerAccount|
-|Store a record of the scores of all scanned QR codes||
-
-### ScoreDB
-| Responsibilities | Collaborators |
-| --- | --- |
-|Maintains the score of a particular player in DB|ScoringSystem|
-||ScoreDBConnector|
 
 
 # Map 
