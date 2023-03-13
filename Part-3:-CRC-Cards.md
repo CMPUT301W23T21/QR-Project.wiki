@@ -35,7 +35,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Contains a Hash object, photo with geolocation, and name of the QRCode | Hash |
-| Creates a map of key values | FireStore |
+| Creates a map of key values of attributes to be used by DB| FireStore |
 | Gets photo of the QR_Code and geolocation | QRCodeActivity |
 | | UserHomeActivity |
 | | LeaderboardAcitvity |
