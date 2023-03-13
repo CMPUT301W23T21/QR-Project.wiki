@@ -23,5 +23,6 @@
 * [Kanban Board](https://github.com/orgs/CMPUT301W23T21/projects/2)
 
 ## Project Part 3:
+* [CRC Cards] (https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-3:-CRC-Cards)
 
 
