@@ -1,73 +1,3 @@
-<!-- # Template
-### Class 1
-| Responsibilities | Collaborators |
-| --- | --- |
-| text | text |
-
-# Code
-### ScannableCode
-| Responsibilities | Collaborators |
-| --- | --- |
-| Contains raw data | Photo |
-| | CodeScanner |
-
-### QR-Code
-| Responsibilities | Collaborators |
-
-### HashedCode
-| Responsibilities | Collaborators |
-| --- | --- |
-| Contains hashed data from scannable code | CodeConverter |
-| Calculates score based on the given system | |
-
-### CodeScanner
-| Responsibilities | Collaborators |
-| --- | --- |
-| Retrieves ScannableCode from Photos | Photo |
-| | ScannableCode |
-
-### CodeConverter
-| Responsibilities | Collaborators |
-| --- | --- |
-| Converts ScannableCode to HashedCode | ScannableCode |
-| | HashedCode |
-
-# Photo
-### Photo
-| Responsibilities | Collaborators |
-| --- | --- |
-| Contains scannable code | Player |
-| Contains geolocation of the scannable code | CodeScanner |
-| | ScannableCode |
-| | Map |
-
-
-# Player
-### Player
-| Responsibilities | Collaborators |
-| --- | --- |
-| Takes photos such that code is scannable and geolocation is saved ## | ScannableCode |
-| | Map |
-| | Photo |
-### PlayerDB
-| Responsibilities | Collaborators |
-| --- | --- |
-| Store Player's information | --- |
-
-
-# Map
-### Map
-| Responsibilities | Collaborators |
-| --- | --- |
-| Places all photos on the map using their geolocation | Photo | -->
-
-
-
-
-
-
-
-
 ### A high-level overview of the main classes and their responsibilities in the QR code hunting app using CRC cards.
 
 # LandingPageActivity
@@ -106,8 +36,8 @@
 | --- | --- |
 | Contains a Hash object, photo with geolocation, and name of the QRCode | Hash |
 | Creates a map of key values | FireStore |
-| | QRCodeActivity |
-| Gets photo of the QR_Code and geolocation| UserHomeActivity |
+| Gets photo of the QR_Code and geolocation | QRCodeActivity |
+| | UserHomeActivity |
 | | LeaderboardAcitvity |
 
 # Hash
