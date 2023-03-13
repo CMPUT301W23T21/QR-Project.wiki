@@ -86,9 +86,9 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Contains a Hash object, photo with geolocation, and name of the QRCode | Hash |
-| Stores the players who scanned it | FireStore |
+| Allows the player to scan the QR_Code | FireStore |
 | Stores the photo with geolocation | QRCodeActivity |
-| | UserHomeActivity |
+| Gets photo of the QR_Code and geolocation| UserHomeActivity |
 | | LeaderboardAcitvity |
 
 # Hash
