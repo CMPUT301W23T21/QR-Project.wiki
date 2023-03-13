@@ -70,6 +70,25 @@
 
 ### A high-level overview of the main classes and their responsibilities in the QR code hunting app using CRC cards.
 
+# LandingPageActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allows user/player to sign up to create a new account | LeaderboardActivity |
+| Connects with the FireBase FireStore to store the data| QRCodeActivity|
+| Views the first page of the app to the user| SignUpActivity |
+| |Hash|
+| |FireStore|
+
+# LeaderboardActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Displays the leaderboard with scores | UserProfileActivity |
+| Connects with the FireBase FireStore to store the data| QRCodeActivity|
+| Displays the user's friends' scores| SignUpActivity |
+| |Hash|
+| |FireStore|
+| |Player|
+
 # QRCodeActivity
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -142,13 +161,6 @@
 | --- | --- |
 |Maintains the score of a particular player in DB|ScoringSystem|
 ||ScoreDBConnector|
-
-### ScoreDBConnector
-| Responsibilities | Collaborators |
-| --- | --- |
-|Connects to the Firebase Firestore database|ScoreDB|
-
-
 
 
 # Map 
