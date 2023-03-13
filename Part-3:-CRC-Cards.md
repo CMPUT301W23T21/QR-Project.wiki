@@ -109,16 +109,18 @@
 |Store the hash of the scanned QR codes to avoid duplicates|
 |Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score||
 
-### PlayersDB
+### FireStore
 | Responsibilities | Collaborators |
 | --- | --- |
-|Maintaining player entities|PlayerAccount|
-|Performing actions: edit, delete player info etc|PlayerDBConnector|
+|Store player's information, including the total score, scanned QR codes, and photos|QRCodeActivity|
+|Adds the new personal file(s) and QR codes to the database when being added|Map|
+|Removes the QR codes from the database when being removed by the user|Player|
+|Store the hash of the scanned QR codes to avoid duplicates|LandingPageActivity|
+|Provide a summary of the player's activity, including the highest-scoring QR codes, the number of QR codes, and the total score|LeaderboardActivity|
+||UserHomeActivity|
+||UserProfileActivity|
+||Hash|
 
-### PlayerDBConnector
-| Responsibilities | Collaborators |
-| --- | --- |
-|Connects to the Firebase Firestore database|PlayerDB|
 
 
 
