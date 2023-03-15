@@ -11,11 +11,9 @@
 The group is to complete the half-way check point
 
 Khoi, Justin, Paul:
-
 Back-end
 
 Abdullah, Aksshat, Luke:
-
 Front-end
 
 # Links:
