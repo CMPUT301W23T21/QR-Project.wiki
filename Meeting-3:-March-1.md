@@ -3,7 +3,7 @@
 - [ ] Luke (excused)
 - [x] Justin
 - [x] Paul
-- [ ] Aksshat (excused)
+- [x] Aksshat 
 - [ ] Abdullah (excused)
 - [x] Khoi
 
