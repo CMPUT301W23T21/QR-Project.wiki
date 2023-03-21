@@ -31,7 +31,7 @@
 * [User Interface Mockup](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-3:-User-Interface-Mockup)
 
 ## Project Part 4:
-* [Storyboard Sequences](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-Storyboard-Sequences)
+* [Storyboard Sequences](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-Storyboard-Sequence)
 * [User Interface Mockup](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-User-Interface-Mockup)
 
 
