@@ -10,8 +10,8 @@
 Demonstrated our working app to the TA
 
 # Planned Work:
-The group is to complete the remaining user stories for the final check-point
-The UML, documentations, and etc are to be up-to-date to match with our current app version
+ - The group is to complete the remaining user stories for the final check-point
+ - The UML, documentations, and etc are to be up-to-date to match with our current app version
 
 Khoi, Justin, Paul:
 US 01.03.01
