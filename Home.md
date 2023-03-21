@@ -34,7 +34,7 @@
 * [Storyboard Sequences](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-Storyboard-Sequence)
 * [User Interface Mockup](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-User-Interface-Mockup)
 * [CRC Cards](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-CRC-Cards)
-* [UML]
+* [UML](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-UML)
 
 
 
