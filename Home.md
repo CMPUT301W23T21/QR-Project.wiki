@@ -17,6 +17,7 @@
 * [Meeting 4](https://github.com/CMPUT301W23T21/QR-Project/wiki/Meeting-4:-March-8)
 * [Meeting 5](https://github.com/CMPUT301W23T21/QR-Project/wiki/Meeting-5:-March-15)
 * [Meeting 6](https://github.com/CMPUT301W23T21/QR-Project/wiki/Meeting-6:-March-22)
+* [Meeting 7](https://github.com/CMPUT301W23T21/QR-Project/wiki/Meeting-7:-March-29)
 
 ## Project Part 2:
 * [CRC Cards](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-2:-CRC-Cards)
