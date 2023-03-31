@@ -4,7 +4,7 @@
 - [x] Justin
 - [x] Paul
 - [ ] Aksshat (Excused)
-- [ ] Abdullah (Excused
+- [ ] Abdullah (Excused)
 - [x] Khoi
 
 # Planned Work:
