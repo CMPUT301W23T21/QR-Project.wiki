@@ -1,2 +1,1 @@
-this is for uml
-will be updated once uml is ready
+[QR-CODE_UML_.pdf](https://github.com/CMPUT301W23T21/QR-Project/files/11142816/QR-CODE_UML_.pdf)
