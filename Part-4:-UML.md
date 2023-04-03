@@ -1,1 +1,2 @@
-[QR-CODE_UML_.pdf](https://github.com/CMPUT301W23T21/QR-Project/files/11142824/QR-CODE_UML_.pdf)
+
+![QR-CODE UML  (1)](https://user-images.githubusercontent.com/90708159/229639173-31f8bc0e-4dc1-422c-9846-7318ed59452d.png
