@@ -1,3 +1,4 @@
+(this will be updated soon)
 ### A high-level overview of the main classes and their responsibilities in the QR code hunting app using CRC cards.
 
 # LandingPageActivity
