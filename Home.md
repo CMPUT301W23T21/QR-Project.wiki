@@ -31,12 +31,14 @@
 * [UML](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-3:-UML)
 * [Storyboard Sequences](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-3:-Storyboard-Sequences)
 * [User Interface Mockup](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-3:-User-Interface-Mockup)
+* [Kanban Board](https://github.com/orgs/CMPUT301W23T21/projects/2)
 
 ## Project Part 4:
 * [Storyboard Sequences](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-Storyboard-Sequence)
 * [User Interface Mockup](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-User-Interface-Mockup)
 * [CRC Cards](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-CRC-Cards)
 * [UML](https://github.com/CMPUT301W23T21/QR-Project/wiki/Part-4:-UML)
+* [Kanban Board](https://github.com/orgs/CMPUT301W23T21/projects/2)
 
 
 
